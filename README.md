@@ -6,6 +6,7 @@
 3. run `npx playwright install` to update the browser (please refer to this link [github playwright issue](https://github.com/microsoft/playwright/issues/12179))
 
 ## How to run 
+
 # Run per test suite
 1. Using play button on test.describe `Sauce Labs E2E Test`
 2. Using terminal by `npx playwright test -g "Sauce Labs E2E Test" --headed`
